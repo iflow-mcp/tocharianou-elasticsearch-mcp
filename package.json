@@ -1,5 +1,5 @@
 {
-  "name": "@tocharianou/elasticsearch-mcp",
+  "name": "@iflow-mcp/tocharianou-elasticsearch-mcp",
   "description": "Elasticsearch MCP Server with full version support (ES 5.x-9.x) and comprehensive API access",
   "version": "0.7.3",
   "mcpName": "io.github.TocharianOU/elasticsearch",
@@ -9,7 +9,7 @@
   "main": "dist/index.js",
   "module": "dist/index.js",
   "bin": {
-    "elasticsearch-mcp": "./dist/index.js"
+    "iflow-mcp-tocharianou-elasticsearch-mcp": "./dist/index.js"
   },
   "repository": {
     "type": "git",

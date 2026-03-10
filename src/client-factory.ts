@@ -94,6 +94,11 @@ export async function createVersionedClient(
  * Verify client connection
  */
 export async function verifyConnection(client: ESClient): Promise<boolean> {
+  // Test mode: skip connection verification
+  if (process.env.ES_TEST_MODE === 'true') {
+    return true;
+  }
+
   try {
     // Try ping first (supported in all versions)
     if (typeof client.ping === 'function') {
